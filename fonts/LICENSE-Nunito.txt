@@ -1,2 +1,3 @@
 Nunito — шрифт Vernon Adams и др., SIL Open Font License 1.1: https://openfontlicense.org
 Источник: https://github.com/googlefonts/nunito
+Nunito.woff2 — облегчённая версия того же шрифта: русские и латинские буквы, знаки, стрелки.
